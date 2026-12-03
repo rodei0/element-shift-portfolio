@@ -1,0 +1,378 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Element Shift - A 2D platformer developed with Unity and C#.">
+    <title>Element Shift | Game Development Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="#" class="logo">MANUEL<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#about">About</a>
+            <a href="#gameplay">Gameplay</a>
+            <a href="#development">Desarrollo</a>
+            <a href="#contact">Links</a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <div class="hero-content">
+                <p class="eyebrow"><span class="status-dot"></span> GAME DEVELOPMENT PROJECT</p>
+
+                <h1>ELEMENT<br><span>SHIFT</span></h1>
+
+                <p class="hero-description">
+                    Plataformas 2D pixel-art donde los elementos
+                    cambian la forma en la que afrontas los obstáculos
+
+                </p>
+
+                <div class="hero-tags">
+                    <span>UNITY 6</span>
+                    <span>C#</span>
+                    <span>2D PLATFORMER</span>
+                </div>
+
+                <div class="hero-buttons">
+    <a href="#about" class="primary-button">
+        EXPLORE PROJECT ↓
+    </a>
+
+    <a href="https://github.com/rodei0/2DPlatformerX"
+       class="secondary-button"
+       target="_blank"
+       rel="noopener noreferrer">
+        GITHUB ↗
+    </a>
+
+    <a href="https://rodei.itch.io/platformerverticalslice"
+       class="secondary-button"
+       target="_blank"
+       rel="noopener noreferrer">
+        PLAY GAME ↗
+    </a>
+</div>
+            </div>
+
+            <div class="hero-image">
+                <img src="assets/gameplay.gif" alt="Element Shift gameplay"
+                     onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder');">
+
+                <div class="placeholder-text">
+                    <span>▶</span>
+                    <p>GAMEPLAY GIF</p>
+                    <small>assets/gameplay.gif</small>
+                </div>
+
+                <div class="image-label">GAMEPLAY</div>
+            </div>
+
+            <div class="hero-decoration">01 / 04</div>
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="section about-section" id="about">
+
+            <div class="section-heading">
+                <span class="section-number">01 — Descripción general</span>
+                <h2>ACERCA DEL <span>JUEGO</span></h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="large-text">
+                        Element Shift es un juego de plataformas 2D centrado principalmente
+                        en el movimiento preciso y las mecánicas de movimiento.
+                    </p>
+
+                    <p>
+                        El jugador puede cambiar entre diferentes estados elementales
+                        para cambiar como se interactua con el entorno, superar obstáculos
+                        y descubrir nuevas maneras de progresar en los niveles
+                    </p>
+
+                    <p>
+                        Es un proyecto individual desarrollado en Unity con C#, centrado 
+                        principalmente en la programación del gameplay, control responsivo
+                        y sistemas reutilizables.
+                    </p>
+                </div>
+
+                <div class="project-info">
+                    <div class="info-item">
+                        <span>ROL</span>
+                        <strong>Todo</strong>
+                    </div>
+
+                    <div class="info-item">
+                        <span>MOTOR</span>
+                        <strong>Unity 6</strong>
+                    </div>
+
+                    <div class="info-item">
+                        <span>Lenguaje</span>
+                        <strong>C#</strong>
+                    </div>
+
+                    <div class="info-item">
+                        <span>GÉNERO</span>
+                        <strong>Plataformas 2D</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- GAMEPLAY -->
+        <section class="section gameplay-section" id="gameplay">
+
+            <div class="section-heading">
+                <span class="section-number">02 — SISTEMAS DE GAMEPLAY</span>
+                <h2><span>MECANICAS</span> PRINCIPALES </h2>
+            </div>
+
+            <div class="mechanics-grid">
+
+                <article class="mechanic-card">
+                    <div class="mechanic-icon">↗</div>
+                    <span class="card-number">01</span>
+                    <h3>MOVIMIENTO DEL JUGADOR</h3>
+                    <p>
+                        Movimiento responsivo, diseñado para crear controles precisos.
+    
+                    </p>
+                    <span class="card-tag">SISTEMA DE MOVIMIENTO</span>
+                </article>
+
+                <article class="mechanic-card">
+                    <div class="mechanic-icon">✦</div>
+                    <span class="card-number">02</span>
+                    <h3>DASH MULTIDIRECCIONAL</h3>
+                    <p>
+                        Una mecánica de dash que permite al jugador moverse en 8 direcciones diferentes.
+                    </p>
+                    <span class="card-tag">HABILIDAD DEL JUGADOR</span>
+                </article>
+
+                <article class="mechanic-card">
+                    <div class="mechanic-icon">◈</div>
+                    <span class="card-number">03</span>
+                    <h3>CAMBIO DE ELEMENTO</h3>
+                    <p>
+                        Cambia entre agua o fuego para interactuar con diferentes elementos del gameplay.
+                    </p>
+                    <span class="card-tag">SISTEMA DE GAMEPLAY</span>
+                </article>
+
+                <article class="mechanic-card">
+                    <div class="mechanic-icon">◇</div>
+                    <span class="card-number">04</span>
+                    <h3>PUNTOS DE GUARDADO</h3>
+                    <p>
+                        Guarda tu progreso a través de diferentes puntos de guardado y vuelve al nivel tras una sesión
+                    </p>
+                    <span class="card-tag">SISTEMA DE GUARDADO</span>
+                </article>
+
+            </div>
+
+            <div class="gameplay-gallery">
+                <div class="gallery-image">
+                    <img src="assets/mechanic-1.gif" alt="Gameplay mechanic 1"
+                         onerror="this.style.display='none'">
+                    <span>01 — MOVEMENT</span>
+                </div>
+
+                <div class="gallery-image">
+                    <img src="assets/mechanic-2.gif" alt="Gameplay mechanic 2"
+                         onerror="this.style.display='none'">
+                    <span>02 — ELEMENTS</span>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- DEVELOPMENT -->
+        <section class="section development-section" id="development">
+
+            <div class="section-heading">
+                <span class="section-number">03 — DESARROLLO TÉCNICO</span>
+                <h2>EL <span>CODIGO</span></h2>
+            </div>
+
+            <p class="large-text development-intro">
+                Crear sistemas de gameplay modulares, mantenibles y fáciles de expandir
+            </p>
+
+            <div class="development-grid">
+                <div class="development-card">
+                    <span class="development-icon">&lt;/&gt;</span>
+                    <h3>PROGRAMACIÓN DE GAMEPLAY</h3>
+                    <p>
+                        Implementación de movimiento del jugador, salto, dash, interacciones elementales, usando C# y Unity
+                    </p>
+                </div>
+
+                <div class="development-card">
+                    <span class="development-icon">▦</span>
+                    <h3>ARQUITECTURA DEL SISTEMA</h3>
+                    <p>
+                        Separar las responsabilidades del gameplay en diferentes scripts para mantener los sistemas organizados y mantenibles.
+                    </p>
+                </div>
+
+                <div class="development-card">
+                    <span class="development-icon">⚙</span>
+                    <h3>HERRAMIENTAS Y TECNOLOGÍAS</h3>
+                    <p>
+                        Unity 6, C#, Universal Render Pipeline, FMOD,
+                        Input System y guardado basado en JSON.
+                    </p>
+                </div>
+            </div>
+
+            <div class="process-box">
+
+    <span class="section-number">PROCESO DEL DESARROLLO</span>
+
+    <h3>DE LA IDEA A LA IMPLEMENTACIÓN</h3>
+
+    <p>
+        Algunas de las implementaciones técnicas y sistemas
+        desarrollados durante la creación de Element Shift.
+    </p>
+
+    <div class="process-gallery">
+
+        <article class="process-item">
+            <div class="process-image">
+                <img src="assets/save-system.jpg" alt="Save System implementation">
+            </div>
+            <div class="process-caption">
+                <h4>SISTEMA DE GUARDADO</h4>
+                <p>
+                    Implementación del sistema de guardado
+                    y carga de datos mediante JSON.
+                </p>
+            </div>
+        </article>
+
+        <article class="process-item">
+            <div class="process-image">
+                <img src="assets/rebind-system.jpg" alt="rebind sys">
+            </div>
+            <div class="process-caption">
+                <h4>SISTEMA DE REASIGNACIÓN DE INPUTS</h4>
+                <p>
+                    Sistema de reasignación de inputs, tanto para mando como para teclado
+                </p>
+            </div>
+        </article>
+
+        <article class="process-item">
+            <div class="process-image">
+                <img src="assets/dash-system.jpg" alt="dash sys">
+            </div>
+            <div class="process-caption">
+                <h4>SISTEMA DE DASH</h4>
+                <p>
+                    Control del dash multidireccional de nuestro personaje.
+                </p>
+            </div>
+        </article>
+
+        <article class="process-item">
+            <div class="process-image">
+                <img src="assets/movement-code.jpg" alt="Movement system code">
+            </div>
+            <div class="process-caption">
+                <h4>SISTEMA DE MOVIMIENTO</h4>
+                <p>
+                    Implementación de movimiento, salto
+                    y control de velocidad del jugador.
+                </p>
+            </div>
+        </article>
+
+    </div>
+
+</div>
+        </section>
+
+
+        <!-- RESULTS -->
+        <section class="section results-section">
+
+            <div class="section-heading">
+                <span class="section-number">04 — RESULTADO FINAL</span>
+                <h2>EL <span>RESULTADO</span></h2>
+            </div>
+
+            <div class="result-grid">
+                <div>
+                    <p class="large-text">
+                        Un proyecto de un videojuego y 
+                        una oportunidad para mejorar mis habilidades como programador especializado en Unity.
+                    </p>
+                    <p>
+                        Con este proyecto, he trabajado en la programación de gameplay, diseño de sistemas, debugging, implementación
+                        de mecánicas interactivas e integración de sonido con FMOD.
+                    </p>
+                </div>
+
+                <div class="result-image">
+                    <img src="assets/final-game.png" alt="Final game screenshot"
+                         onerror="this.style.display='none'">
+                    <span></span>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer id="contact">
+            <div>
+                <span class="section-number">GRACIAS POR VISITAR</span>
+                <h2>ESTOS SON MIS<br><span>CONTACTOS.</span></h2>
+            </div>
+
+            <div class="footer-links">
+                <a href="https://github.com/rodei0" target="_blank" rel="noopener">GITHUB ↗</a>
+                <a href="https://rodei.itch.io/" target="_blank" rel="noopener">ITCH.IO ↗</a>
+                <a href="mailto:manuelalonsosecond@gmail.com">EMAIL ↗</a>
+            </div>
+
+            <div class="footer-bottom">
+                <span>MANUEL ALONSO PLAZA</span>
+                <span>© <span id="year"></span> — GAME DEVELOPMENT</span>
+            </div>
+        </footer>
+
+    </main>
+
+</body>
+</html>
