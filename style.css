@@ -604,6 +604,7 @@ footer h2 {
 }
 
 
+
 /* =========================
    RESPONSIVE / MOBILE
 ========================= */
@@ -695,7 +696,7 @@ footer h2 {
     .footer-bottom {
         flex-direction: column;
     }
-
+}
 
 /* SCROLL ANIMATION */
 
